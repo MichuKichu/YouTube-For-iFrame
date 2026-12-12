@@ -12,10 +12,11 @@
 
   <script>
     const params = new URLSearchParams(window.location.search);
-    const id = params.get('id');
-    if (id) {
-      document.getElementById('player').src = "https://youtube.com" + id + "?autoplay=1&rel=0";
-    }
+    // Jeśli nie podasz ?id= w linku, załaduje się domyślny film testowy (dQw4w9WgXcQ)
+    const id = params.get('id') || 'dQw4w9WgXcQ';
+    
+    const baseUrl = "https://youtube.com";
+    document.getElementById('player').src = baseUrl + id + "?autoplay=1&rel=0";
   </script>
 </body>
 </html>
