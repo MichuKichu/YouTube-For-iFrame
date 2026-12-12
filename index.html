@@ -14,7 +14,10 @@
     const params = new URLSearchParams(window.location.search);
     const id = params.get('id') || 'dQw4w9WgXcQ';
     
-    const url = ['https:/', 'https://youtube.com', 'embed', id].join('/') + '?autoplay=1&rel=0';
+    const domena = "www.youtube";
+    const rozszerzenie = ".com";
+    const url = "https://" + domena + rozszerzenie + "/embed/" + id + "?autoplay=1&rel=0";
+    
     document.getElementById('player').src = url;
   </script>
 </body>
